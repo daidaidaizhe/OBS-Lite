@@ -1,0 +1,12 @@
+# Release binaries are uploaded as GitHub Release assets.
+*.exe
+*.zip
+*.7z
+
+# Local and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+__pycache__/
+*.py[cod]
